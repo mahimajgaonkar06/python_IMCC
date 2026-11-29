@@ -1,3 +1,4 @@
+open("egFile1,txt","x")
 count=0
 vowels=['a','e','i','o','u','A','E','I','O','U']
 # writing into file
